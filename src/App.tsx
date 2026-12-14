@@ -96,7 +96,7 @@ export default function App() {
         {alerts && <div className="panel alerts"><strong>Notifications</strong>
           {items.length ? items.slice(0,3).map(item => <p key={item.id}>{item.workbook} · {item.status}</p>) : <p>No notifications yet</p>}
         </div>}
-        <div className="profile"><span>AM</span><div>Alex Morgan<small>Administrator</small></div></div>
+        <div className="profile"><span>MK</span><div>Kiruthika<small>Administrator</small></div></div>
       </header>
       <main>
         {warning && <div role="alert" className="mb-5 rounded-lg bg-amber-50 p-4 text-amber-800">{warning}</div>}
